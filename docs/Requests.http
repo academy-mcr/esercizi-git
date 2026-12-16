@@ -1,0 +1,25 @@
+@baseUrl = http://127.0.0.1:8080
+
+### Full catalog
+GET {{baseUrl}}/api/courses
+
+### Mixed case
+GET {{baseUrl}}/api/courses?title=JaVa
+
+### Surrounding spaces
+GET {{baseUrl}}/api/courses?title=%20gIt%20
+
+### Partial title
+GET {{baseUrl}}/api/courses?title=undam
+
+### Empty value
+GET {{baseUrl}}/api/courses?title=
+
+### Whitespace only
+GET {{baseUrl}}/api/courses?title=%20%20
+
+### No match
+GET {{baseUrl}}/api/courses?title=Python
+
+### Category only
+GET {{baseUrl}}/api/courses?title=Backend
