@@ -4,7 +4,7 @@ Sostituisci i campi fra parentesi quadre. Bastano risposte brevi in italiano. No
 
 ## 1. Profilo IDE e Git
 
-- Schema di formattazione e profilo di ispezione attivi — [nomi]
+- Schema di formattazione e profilo di ispezione attivi — [Project e CourceCatalog]
 - Tre esempi di regole applicate — [rientro Java (4 spazi senza tabulazioni), rientro JSON (2 spazi), fine riga CMD (CRLF)] - Quando una sezione cambia una sola proprietà, restano valide le altre proprietà definite in `.editorconfig` e nei profili condivisi.
 - File nascosto che Git deve condividere — [percorso e motivo]
 - File personale che deve restare locale — [percorso e motivo]
@@ -14,7 +14,7 @@ Sostituisci i campi fra parentesi quadre. Bastano risposte brevi in italiano. No
 
 - Una riga di CourseService prima della formattazione — [esempio]
 - La stessa riga dopo la formattazione — [esempio]
-- Segnalazione di IntelliJ — [import e gravità]
+- Segnalazione di IntelliJ — [import e gravità (l'import non utilizzato in CurseService.java è segnalato come Warning)]
 - Differenza tra segnalare, riformattare e rimuovere un import — [spiegazione]
 
 ## 3. Valutazione della proposta AI
