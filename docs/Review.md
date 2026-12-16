@@ -5,7 +5,7 @@ Sostituisci i campi fra parentesi quadre. Bastano risposte brevi in italiano. No
 ## 1. Profilo IDE e Git
 
 - Schema di formattazione e profilo di ispezione attivi — [nomi]
-- Tre esempi di regole applicate — [rientro Java, rientro JSON, fine riga CMD]
+- Tre esempi di regole applicate — [rientro Java (4 spazi senza tabulazioni), rientro JSON (2 spazi), fine riga CMD (CRLF)] - Quando una sezione cambia una sola proprietà, restano valide le altre proprietà definite in `.editorconfig` e nei profili condivisi.
 - File nascosto che Git deve condividere — [percorso e motivo]
 - File personale che deve restare locale — [percorso e motivo]
 - Perché la vecchia esclusione di .idea va cambiata — [spiegazione]
