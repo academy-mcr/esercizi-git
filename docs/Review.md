@@ -12,10 +12,10 @@ Sostituisci i campi fra parentesi quadre. Bastano risposte brevi in italiano. No
 
 ## 2. Lettura del diff
 
-- Una riga di CourseService prima della formattazione — [esempio]
-- La stessa riga dopo la formattazione — [esempio]
+- Una riga di CourseService prima della formattazione — [String query=title==null?"":title.strip().toLowerCase(Locale.ROOT);]
+- La stessa riga dopo la formattazione — [      String query = title == null ? "" : title.strip().toLowerCase(Locale.ROOT);]
 - Segnalazione di IntelliJ — [import e gravità (l'import non utilizzato in CurseService.java è segnalato come Warning)]
-- Differenza tra segnalare, riformattare e rimuovere un import — [spiegazione]
+- Differenza tra segnalare, riformattare e rimuovere un import — [segnalare (mostrare un avviso senza toccare il file), riformattare (sistemare solo indentazione senza alterare elementi del codice), Rimuovere un import (modifica del codice eliminando fisicamente l'import non utilizzato)]
 
 ## 3. Valutazione della proposta AI
 
@@ -44,5 +44,5 @@ Per ogni punto scrivi “accetto” o “rifiuto”, cita la sezione del tuo AGE
 - Prompt per una revisione in sola lettura — [scrivi qui]
 - Una domanda a cui risponde README.md e una a cui risponde AGENTS.md — [due domande]
 - Perché un’istruzione testuale da sola non impedisce un push — [spiegazione]
-- Test prima e dopo — [esito reale o motivo della mancata esecuzione]
+- Test prima e dopo — [test 10/10 superati prima della formattazione e 10/10 superati dopo, 0 errori e 0 fallimenti]
 - File controllati nel diff finale — [percorsi]
