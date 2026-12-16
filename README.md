@@ -1,7 +1,7 @@
 # Course Catalog · Preparare il repository per un nuovo collega
 
 > **Argomenti:** EditorConfig, Code Style e profili di ispezione IntelliJ condivisi, `.gitignore` selettivo, lettura del diff, istruzioni per agenti AI (`AGENTS.md`)
-> **Consegna:** `<GIORNO E DATA>` alle `<HH:MM>` (ora di Roma)
+> **Consegna:** `16/12` alle `18:00` (ora di Roma)
 
 ---
 
