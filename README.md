@@ -102,8 +102,8 @@ Clona il repository, crea il tuo branch (vedi **Consegna**), apri la cartella co
 
 ### Branch
 
-- Branch di partenza: `lab/esercizio-course-catalog-team-setup`
-- Il tuo branch: `consegna/esercizio-course-catalog-team-setup-<cognome>` (cognome minuscolo, senza spazi né accenti)
+- Branch di partenza: `lab/esercizi-git-stretch`
+- Il tuo branch: `consegna/esercizi-git-stretch-cognome` (cognome minuscolo, senza spazi né accenti)
 
 ### Commit
 
