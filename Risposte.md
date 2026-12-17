@@ -29,7 +29,37 @@ Diff complessivo `base..feature/catalogo`: 2 file modificati (`CourseController.
 
 Quali due commit hai unito e perché? Come sono cambiati i messaggi e gli identificativi?
 
+Ho eseguito `git rebase -i base` su `feature/catalogo` con questa lista:
+
+```
+reword 4e8baad added new course
+fixup f7f5eb0 edited git stretch course
+reword b8bf04f edited title
+reword b6783e0 edited link text
+```
+
+**Commit uniti.** Ho unito `4e8baad` (added new course) e `f7f5eb0` (edited git stretch course): riguardano lo stesso requisito, il corso Git Stretch di tre ore. Spostando la correzione subito sotto il commit che aggiunge il corso e usando `fixup`, il corso compare già con la durata corretta in un unico commit e lo stato intermedio errato (2 ore) sparisce dalla cronologia. I commit del titolo e del link sono rimasti separati perché rispondono a due richieste diverse del cliente.
+
+**Messaggi.** Tutti e quattro i messaggi originali sono stati sostituiti: quello di `f7f5eb0` è stato scartato dal `fixup`; gli altri tre sono stati riscritti con `reword` in messaggi in inglese che descrivono la modifica senza dover aprire i file.
+
+**Identificativi.** Tutti e tre i commit finali hanno hash nuovi, anche quelli del titolo e del link il cui diff è identico all'originale: l'hash dipende anche dal messaggio e dal commit genitore, che sono cambiati. I commit originali non sono stati cancellati: non sono più raggiungibili da `feature/catalogo`, ma restano nel reflog (vedi Recupero).
+
 Incolla il Log finale di feature/catalogo con gli hash brevi.
+
+```
+$ git log --oneline base..feature/catalogo
+58b4034 feat: clarify JSON data link text without changing its target
+252a9f2 feat: change page heading to Corsi in programma
+61e37ef feat: add Git Stretch course with 3-hour duration
+```
+
+| Ordine | Hash | Messaggio | Modifica |
+|---|---|---|---|
+| 1 | `61e37ef` | feat: add Git Stretch course with 3-hour duration | `CourseController.java`: aggiunge Git Stretch con 3 ore |
+| 2 | `252a9f2` | feat: change page heading to Corsi in programma | `index.html`: cambia solo l'`<h1>` |
+| 3 | `58b4034` | feat: clarify JSON data link text without changing its target | `index.html`: cambia solo il testo del link, `href="/api/courses"` invariato |
+
+**Verifiche.** `git log --oneline base..feature/catalogo` mostra esattamente 3 commit; `git diff f7f5eb0 feature/catalogo` non produce output, quindi il contenuto finale è identico a quello dei quattro commit originali; `main` e `base` puntano ancora a `b32d8ce`.
 
 ## 2. Recupero
 
