@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academy | Catalogo</title>
+<style>
+body{background:#101f33;color:#f8fafc;font:120% system-ui;margin:10vh auto;padding:0 6%;max-width:820px}
+small,b{color:#60e1c3}small{letter-spacing:.18em}h1{font-size:clamp(2rem,6vw,4rem)}
+article{display:flex;justify-content:space-between;border-top:1px solid #53677d;padding:1.3em 0;gap:1em}
+b{white-space:nowrap}
+</style>
+<small>ACADEMY / GIT STRETCH</small>
+<h1>Corsi in programma</h1>
+<main></main>
+<a style="color:#addaff" href="/api/courses">Apri i dati JSON →</a>
+<script>
+const main = document.querySelector('main');
+fetch('/api/courses').then(response => response.json()).then(courses => {
+    for (const course of courses) {
+        const row = document.createElement('article');
+        const duration = document.createElement('b');
+        duration.textContent = course.hours + ' ore';
+        row.append(course.title, duration);
+        main.append(row);
+    }
+}).catch(() => main.textContent = 'Avvia Spring Boot e apri http://localhost:8080/');
+</script>
+</html>
