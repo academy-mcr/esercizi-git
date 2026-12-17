@@ -1,7 +1,7 @@
 # Il rilascio del catalogo 1.1
 
 > **Argomenti:** lettura della cronologia Git, rebase interattivo, reflog e recupero di commit, strategie di rilascio GitFlow e trunk-based, tag, bundle Git
-> **Consegna:** `<GIORNO E DATA>` alle `<HH:MM>` (ora di Roma)
+> **Consegna:** `17/12` alle `18:00` (ora di Roma)
 
 ---
 
@@ -113,8 +113,8 @@ Apri il repository locale `catalogo` e controlla che non ci siano modifiche in s
 
 ### Branch
 
-- Branch di partenza: `lab/esercizio-rilascio-catalogo-1-1`
-- Il tuo branch: `consegna/esercizio-rilascio-catalogo-1-1-<cognome>` (cognome minuscolo, senza spazi né accenti)
+- Branch di partenza: `lab/esercizi-git-stretch-2`
+- Il tuo branch: `consegna/esercizi-git-stretch-2-cognome` (cognome minuscolo, senza spazi né accenti)
 
 ### Commit
 
@@ -142,7 +142,7 @@ Non committare mai credenziali, `.env`, file personali o la cartella del reposit
 
 ### Pull Request
 
-- Una sola PR dal tuo branch verso `lab/esercizio-rilascio-catalogo-1-1`, assegnata al referente tecnico `<REFERENTE_TECNICO>`. Non fare il merge.
+- Una sola PR dal tuo branch verso `lab/esercizi-git-stretch-2`, assegnata al referente tecnico. Non fare il merge.
 - Titolo: `Prepare catalog 1.1 history and compare release strategies`.
 - Descrizione: due righe su come hai verificato il lavoro, per esempio il numero di commit su ciascun branch, il confronto dei file tra i due rilasci e l'esito di `git bundle verify`.
 - In **Files changed** devono esserci solo `Risposte.md` e `Consegna.bundle`. Se manca qualcosa, correggi sullo stesso branch e aggiorna la stessa PR.
